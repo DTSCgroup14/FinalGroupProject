@@ -152,8 +152,8 @@ Potential improvements include:
 
 **Course:** DTSC-2302 Modeling and Society
 
+**GitHub Repository:** [DTSCgroup14/FinalGroupProject](https://github.com/DTSCgroup14/FinalGroupProject)
+
 **Project report:**  [DTSCgroup14/FinalGroupProject](https://github.com/DTSCgroup14/FinalGroupProject/tree/main/FinalReport)
 
 **Poster:** [DTSCgroup14/FinalGroupProject](https://github.com/DTSCgroup14/FinalGroupProject/tree/main/Poster)
-
-**GitHub Repository:** [DTSCgroup14/FinalGroupProject](https://github.com/DTSCgroup14/FinalGroupProject)

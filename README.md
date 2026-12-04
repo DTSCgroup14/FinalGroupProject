@@ -1,7 +1,7 @@
 # 🎬 Content-Based Movie & TV Recommendation System
 
 <p align="center">
-  <strong> <strong>Mathew Thow • Sharon Adande • Harsimran Singh</strong>
+  <strong> <strong>Matthew Thow • Sharon Adande • Harsimran Singh</strong>
   <br><br>
     University of North Carolina at Charlotte</strong><br>
   2302 Data Science Group Project
